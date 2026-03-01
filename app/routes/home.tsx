@@ -1,5 +1,6 @@
 import Navbar from "components/Navbar";
 import Button from "components/ui/Button";
+import Upload from "components/Upload";
 import { ArrowRight, ArrowUpRight, Clock, Layers } from "lucide-react";
 
 export function meta({}) {
@@ -50,7 +51,7 @@ export default function Home() {
               <p>Supports JPG, PNG, formats up to 10MB</p>
             </div>
 
-            <p>Upload images</p>
+            <Upload/>
           </div>
         </div>
       </section>
